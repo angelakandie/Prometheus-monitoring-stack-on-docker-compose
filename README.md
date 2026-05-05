@@ -70,7 +70,8 @@ docker compose up -d
 
    * Username: `admin`
    * Password: `admin`
-Change your credentials after first log in
+
+Change your credentials after the first log in
 
 2. Add Prometheus data source:
 
