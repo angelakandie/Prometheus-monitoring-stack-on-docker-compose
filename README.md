@@ -99,26 +99,6 @@ Alertmanager handles alert routing and state management.
 
 ---
 
-## 📸 Live Demo
-
-### 📊 Grafana Dashboard
-
-![Grafana Dashboard](./screenshots/grafana-dashboard.png)
-
----
-
-### 🚨 Prometheus Alert Firing
-
-![Prometheus Alert](./screenshots/prometheus-alert.png)
-
----
-
-### 🔔 Alertmanager View
-
-![Alertmanager](./screenshots/alertmanager.png)
-
----
-
 ## 📁 Project Structure
 
 ```
